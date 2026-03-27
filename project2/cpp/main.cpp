@@ -1,9 +1,10 @@
 #include <iostream>
 #include <string>
-#include <jwt-cpp/jwt.h>
-#include <httplib.h>
-#include <openssl/evp.h>
-#include <openssl/pem.h>
+#include <algorithm>
+//#include <jwt-cpp/jwt.h>
+//#include <httplib.h>
+//#include <openssl/evp.h>
+#include <openssl/pem.h> //this is causing many errors
 
 std::string bignum_to_raw_string(const BIGNUM *bn)
 {
